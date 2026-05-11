@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Wisnu Saputr</title>
+
+  <!-- Google Fonts: Syne (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap"
+    rel="stylesheet" />
+
+  <!-- Font Awesome icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+  <!-- EmailJS SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script>
+    // ✏️ Ganti dengan Public Key EmailJS kamu
+    emailjs.init({ publicKey: 'kH48hfc0DtX6PCMiN' });
+  </script>
+</head>
+
+<body>
+
+  <!-- ========== CURSOR ========== -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">WS<span class="dot">.</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Dark mode toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fa-solid fa-sun" id="themeIcon"></i>
+        </button>
+        <!-- Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="home">
+    <!-- Decorative grid lines -->
+    <div class="grid-lines" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">👋 Available for freelance</p>
+      <h1 class="hero-title reveal">
+        Hi, I'm <br>
+        <span class="gradient-text">Wisnu Saputra</span>
+      </h1>
+      <p class="hero-role reveal">Front end Developer &amp; UI Designer</p>
+      <p class="hero-desc reveal">
+        I craft pixel-perfect, performant digital experiences — turning ideas
+        into elegant products that live on the web.
+      </p>
+      <div class="hero-cta reveal">
+        <a href="#contact" class="btn btn-primary">Contact Me <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="cv.pdf" download class="btn btn-outline">Download CV <i class="fa-solid fa-download"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal">
+      <!-- Profile avatar (geometric abstract) -->
+      <div class="avatar-wrap">
+        <div class="avatar-ring"></div>
+        <div class="avatar-ring ring2"></div>
+        <div class="avatar-img">
+          <img src="assets/wisnu.peg.jpeg" alt="wisnu">
+          <div class="avatar-placeholder">
+            
+          </div>
+        </div>
+        <div class="floating-badge badge1"><i class="fa-brands fa-js"></i> JavaScript</div>
+        <div class="floating-badge badge2"><i class="fa-brands fa-react"></i> React</div>
+        <div class="floating-badge badge3"><i class="fa-solid fa-database"></i> Node.js</div>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-label reveal">/ about me</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title reveal">Crafting experiences, <br><em>not just code.</em></h2>
+          <p class="reveal">
+            I'm a full-stack developer based in Jakarta with 3+ years of experience building
+            web applications that are fast, accessible, and beautifully designed. I love the
+            intersection of engineering and design.
+          </p>
+          <p class="reveal">
+            When I'm not pushing pixels, you'll find me tinkering with open-source projects,
+            writing about web performance, or brewing the perfect cup of pour-over coffee.
+          </p>
+          <div class="about-stats reveal">
+            <div class="stat">
+              <span class="stat-number" data-count="1">0</span><span>+</span>
+              <span class="stat-label">Projects Done</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-count="3">0</span><span>+</span>
+              <span class="stat-label">Years Exp.</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-count="1">0</span><span>+</span>
+              <span class="stat-label">Happy Clients</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-img-wrap reveal">
+          <div class="about-img-frame">
+            <div class="about-img-inner">
+              <i class="fa-solid fa-code"></i>
+            </div>
+          </div>
+          <div class="about-tags">
+            <span class="tag">Problem Solver</span>
+            <span class="tag">Clean Code</span>
+            <span class="tag">Team Player</span>
+            <span class="tag">Fast Learner</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-label reveal">/ skills</div>
+      <h2 class="section-title reveal">What I bring <br><em>to the table.</em></h2>
+      <p class="section-sub reveal">Technologies &amp; tools I work with regularly</p>
+
+      <div class="skills-grid reveal">
+        <!-- Frontend -->
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
+          <h3>HTML5</h3>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="95"></div>
+          </div>
+          <span class="skill-pct">95%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-brands fa-css3-alt"></i></div>
+          <h3>CSS3 / Tailwind</h3>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="90"></div>
+          </div>
+          <span class="skill-pct">90%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-brands fa-js"></i></div>
+          <h3>JavaScript</h3>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="88"></div>
+          </div>
+          <span class="skill-pct">88%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-brands fa-react"></i></div>
+          <h3>React / Next.js</h3>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="85"></div>
+          </div>
+          <span class="skill-pct">85%</span>
+        </div>
+        <!-- Backend -->
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-brands fa-node-js"></i></div>
+          <h3>Node.js / Express</h3>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="80"></div>
+          </div>
+          <span class="skill-pct">80%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-brands fa-python"></i></div>
+          <h3>Python</h3>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="75"></div>
+          </div>
+          <span class="skill-pct">75%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+          <h3>SQL / MongoDB</h3>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="78"></div>
+          </div>
+          <span class="skill-pct">78%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-brands fa-git-alt"></i></div>
+          <h3>Git / GitHub</h3>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="92"></div>
+          </div>
+          <span class="skill-pct">92%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-label reveal">/ projects</div>
+      <h2 class="section-title reveal">Selected <br><em>work.</em></h2>
+
+      <div class="projects-grid">
+
+        <article class="project-card reveal" data-index="01">
+          <div class="project-thumb">
+            <div class="project-thumb-bg" style="--hue:220"></div>
+            <div class="project-thumb-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">E-Commerce</span>
+            <h3>ShopWave</h3>
+            <p>Full-stack e-commerce platform built with Next.js, Stripe payments, and Postgres. Features real-time
+              inventory updates.</p>
+            <div class="project-tech">
+              <span>Next.js</span><span>Tailwind</span><span>Stripe</span><span>Postgres</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="link-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" class="link-icon" aria-label="Live demo"><i
+                  class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-index="02">
+          <div class="project-thumb">
+            <div class="project-thumb-bg" style="--hue:160"></div>
+            <div class="project-thumb-icon"><i class="fa-solid fa-chart-line"></i></div>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Dashboard</span>
+            <h3>DataLens</h3>
+            <p>Analytics dashboard with interactive charts, real-time data streaming via WebSockets, and role-based
+              access control.</p>
+            <div class="project-tech">
+              <span>React</span><span>D3.js</span><span>Node</span><span>Redis</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="link-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" class="link-icon" aria-label="Live demo"><i
+                  class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-index="03">
+          <div class="project-thumb">
+            <div class="project-thumb-bg" style="--hue:300"></div>
+            <div class="project-thumb-icon"><i class="fa-solid fa-comment-dots"></i></div>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Social App</span>
+            <h3>ThreadSpace</h3>
+            <p>Microblogging platform with infinite scroll, image uploads via Cloudinary, and a follow/unfollow system.
+            </p>
+            <div class="project-tech">
+              <span>Vue</span><span>Firebase</span><span>Cloudinary</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="link-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" class="link-icon" aria-label="Live demo"><i
+                  class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-index="04">
+          <div class="project-thumb">
+            <div class="project-thumb-bg" style="--hue:40"></div>
+            <div class="project-thumb-icon"><i class="fa-solid fa-brain"></i></div>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">AI Tool</span>
+            <h3>Quillify</h3>
+            <p>AI-powered writing assistant that generates blog posts and emails. Integrates GPT-4 with custom
+              fine-tuning for brand tone.</p>
+            <div class="project-tech">
+              <span>Next.js</span><span>OpenAI</span><span>Prisma</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="link-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" class="link-icon" aria-label="Live demo"><i
+                  class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-label reveal">/ contact</div>
+      <h2 class="section-title reveal">Let's build <br><em>something great.</em></h2>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <p>Have a project in mind or just want to say hello? My inbox is always open.</p>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-icon"><i class="fa-solid fa-envelope"></i></span>
+              <span>wisnusaputra110305@email.com</span>
+            </li>
+            <li>
+              <span class="contact-icon"><i class="fa-solid fa-location-dot"></i></span>
+              <span>Jakarta, Indonesia</span>
+            </li>
+            <li>
+              <span class="contact-icon"><i class="fa-solid fa-clock"></i></span>
+              <span>Mon – Fri, 09:00 – 18:00 WIB</span>
+            </li>
+          </ul>
+          <div class="social-links">
+            <a target="_blank" href="https://github.com/wisnusap-dev" aria-label="GitHub"><i
+                class="fa-brands fa-github"></i></a>
+            <a target="_blank" href="https://www.linkedin.com/in/wisnu-saputra-b19949407/" aria-label="LinkedIn"><i
+                class="fa-brands fa-linkedin-in"></i></a>
+            <a target="_blank" href="https://www.Instagram.com/wsnuusptr" aria-label="Instagram"><i
+                class="fa-brands fa-instagram"></i></a>
+            <a target="_blank" href="https://wa.me/628988499676" aria-label="Whatsapp"><i
+                class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your full name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">
+            Send Message <i class="fa-solid fa-paper-plane"></i>
+          </button>
+          <p class="form-success" id="formSuccess">✅ Pesan terkirim! Saya akan segera membalas.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="nav-logo">WS<span class="dot">.</span></a>
+      <p>© 2025 Wisnu Saputra. Crafted with <i class="fa-solid fa-heart"></i> in Jakarta.</p>
+      <div class="social-links small">
+        <a href="https://www.GitHub.com/in/wisnusap-dev/" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a target="_blank" href="https://www.linkedin.com/in/wisnu-saputra-b19949407/" aria-label="LinkedIn"><i
+            class="fa-brands fa-linkedin-in"></i></a>
+        <a target="_blank" href="https://www.Instagram.com/wsnuusptr" aria-label="Instagram"><i
+            class="fa-brands fa-instagram"></i></a>
+        <a target="_blank" href="https://wa.me/628988499676" aria-label="Whatsapp"><i
+            class="fa-brands fa-whatsapp"></i></a>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-top" id="backTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
